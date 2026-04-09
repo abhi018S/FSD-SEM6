@@ -1,0 +1,58 @@
+
+    /* Container */
+    div {
+      width: 320px;
+      margin: 40px auto;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top buttons */
+    div > button {
+      padding: 10px 20px;
+      margin: 5px;
+      background: #e3e3e3;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    div > button:hover {
+      background: #ccc;
+    }
+
+    /* Form */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    form input {
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #aaa;
+      font-size: 16px;
+    }
+
+    form input:focus {
+      outline: none;
+      border-color: #4a90e2;
+    }
+
+    /* Bottom signup button */
+    div button:last-child {
+      width: 100%;
+      background: #4a90e2;
+      color: #fff;
+      font-size: 18px;
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+
+    div button:last-child:hover {
+      background: #3a78c4;
+    }
+ 
